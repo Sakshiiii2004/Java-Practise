@@ -9,11 +9,9 @@ public class primeNumber {
             if(number%i == 0){
                 return false;
             }
-
         }
         return true;
     }
-
     public static void main(String[] args) {
         System.out.println(prime());
     }

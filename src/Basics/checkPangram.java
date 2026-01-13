@@ -22,8 +22,8 @@ public class checkPangram {
     public static void main(String[] args) {
         String str = "The quick brown fox jumps over the lazy dog.";
         String str1 = "sakshi";
-        boolean result = isPangram(str1);
-        System.out.println(str1);
+        boolean result = isPangram(str);
+        System.out.println(str);
         System.out.println("isPangram ? "+result);
 
 
